@@ -1,0 +1,43 @@
+{
+  "repository": "https://git.eden-emu.dev/eden-emu/eden",
+  "commit": "bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6",
+  "retrieved": "2026-12-15",
+  "license": "GPL-3.0-or-later; older GPL-2.0-or-later notices retained",
+  "files": {
+    "configure_input_player.cpp": {
+      "upstream_path": "src/yuzu/configuration/configure_input_player.cpp",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/src/yuzu/configuration/configure_input_player.cpp",
+      "sha256": "19b189309442b21c23aa32f4118e0cd484eee911c11664575019554a8906d9f7"
+    },
+    "configure_input_player.ui": {
+      "upstream_path": "src/yuzu/configuration/configure_input_player.ui",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/src/yuzu/configuration/configure_input_player.ui",
+      "sha256": "ff84af2f541fb862567be576bda3fa5ed4892eca438a89ac8ded8a6f237a7727"
+    },
+    "qt_config.cpp": {
+      "upstream_path": "src/qt_common/config/qt_config.cpp",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/src/qt_common/config/qt_config.cpp",
+      "sha256": "01cf3e1985102248eede7e1deb3c965fb03cdea0fca8f2cfa4fd8d5b3fcc3ac4"
+    },
+    "input_profiles.cpp": {
+      "upstream_path": "src/yuzu/configuration/input_profiles.cpp",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/src/yuzu/configuration/input_profiles.cpp",
+      "sha256": "559b7955497da297d5c72492841aa955505557543991dfcffb3f98b61e9f39f1"
+    },
+    "keyboard.cpp": {
+      "upstream_path": "src/input_common/drivers/keyboard.cpp",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/src/input_common/drivers/keyboard.cpp",
+      "sha256": "eae8cecbad08a827f0eb05a919af9a3b9757b9ab045bde23f22bca284ab73d3b"
+    },
+    "settings_input.ixx": {
+      "upstream_path": "src/common/settings/settings_input.ixx",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/src/common/settings/settings_input.ixx",
+      "sha256": "9356e56127b7fb8ca8d635bb17411257e993d9840859393f86d43ef9c46c357a"
+    },
+    "LICENSE.txt": {
+      "upstream_path": "LICENSE.txt",
+      "url": "https://git.eden-emu.dev/eden-emu/eden/raw/commit/bdfc5a1207d8a3e3fcb4eb18c0b79e85a52ea6c6/LICENSE.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+name: device_controller
+description: Bluetooth keyboard and generic gamepad with editable controls.
+publish_to: none
+version: 0.2.47+49
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+    - LICENSE
+    - THIRD_PARTY_NOTICES.md
+    - assets/eden/
+    - assets/citra/
+    - MPL-2.0.txt
+    - DEJAVU-LICENSE.txt
+  fonts:
+    - family: ControllerSymbols
+      fonts:
+        - asset: assets/fonts/DejaVuSans.ttf

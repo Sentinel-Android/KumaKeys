@@ -1,0 +1,11 @@
+# Navigation area and individual control feedback
+
+Android navigation-button/gesture area now follows the selected app appearance, including explicit Light/Dark overrides and System mode changes. A theme-aware region covers the app navigator, paints the background behind the edge-to-edge navigation inset and supplies contrasting navigation icons. The legacy navigation colour/divider is provided for older Android. Automatic navigation contrast scrims are disabled so the OS does not add a mismatched translucent strip. Android 16+ controls navigation-bar transparency; the app paints its underlying page rather than attempting to opt out of edge-to-edge.
+
+The style follows route/theme changes on the main page, Settings, profiles/mappings and licence pages. Fullscreen controller/editor canvases retain their saved black background and use light transient system buttons, including when the surrounding app uses Light mode. Existing fullscreen controller/editor visibility handling is retained. Android 9/10 fullscreen transitions now preserve the light/dark system-bar appearance flags instead of clearing them.
+
+Switch and checkbox rows in layout options, stick adjustments, modifier mapping and canvas editing now use individual control touch targets. Labels and empty row space do not toggle the control or receive a row-wide selection/press/hover highlight. Native switch/checkbox feedback, accessibility labels, focus behavior and mixed-value editing remain. The shared row change applies on Android and Windows.
+
+Built on 0.2.45+47, which uses the restored 0.2.38 UI base and original 0.2.32+34 Bluetooth implementation. Native Android Bluetooth service/report definitions, Windows Bluetooth helper, HID report formats and saved controller data are retained. No companion, Shizuku or driver features are introduced.
+
+Automated verification covers navigation colour/icon/contrast styles, actual platform style calls, explicit modes against opposite OS themes, System changes, back navigation, switch/checkbox label touch isolation in both themes/platforms, accessibility labels and tri-state input. The existing controller/settings suites and HID/package checks also run. Physical Android system-bar rendering and Bluetooth hardware remain device tests.

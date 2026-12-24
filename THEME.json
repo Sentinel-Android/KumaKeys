@@ -1,0 +1,55 @@
+{
+  "KumaKeys": {
+    "logoAccent": "#FB9B10",
+    "light": {
+      "background": "#FFF7E8",
+      "surface": "#FFFFFF",
+      "text": "#101C30",
+      "mutedText": "#4F5D71",
+      "primary": {
+        "fill": "#FB9B10",
+        "label": "#0B172B",
+        "border": "#9F5D00",
+        "hover": "#F09511",
+        "pressed": "#E38E13"
+      },
+      "secondary": {
+        "fill": "#FFE9BE",
+        "label": "#814900",
+        "border": "#9F5D00",
+        "hover": "#F9E1B5",
+        "pressed": "#F4DBAD"
+      },
+      "focusRing": "#814900",
+      "disabled": {
+        "fill": "#E9EBEC",
+        "label": "#536072"
+      }
+    },
+    "dark": {
+      "background": "#1B160E",
+      "surface": "#2B2214",
+      "text": "#F7F9FF",
+      "mutedText": "#BEC7D6",
+      "primary": {
+        "fill": "#FFBD54",
+        "label": "#0B172B",
+        "border": null,
+        "hover": "#FFC05C",
+        "pressed": "#FFC465"
+      },
+      "secondary": {
+        "fill": "#432E12",
+        "label": "#FFCF80",
+        "border": "#EBAC46",
+        "hover": "#4C3618",
+        "pressed": "#543C1C"
+      },
+      "focusRing": "#FFCF80",
+      "disabled": {
+        "fill": "#3D3529",
+        "label": "#B9C0D0"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="KumaKeys" Language="1033" Version="0.2.47" Manufacturer="Aditusan" UpgradeCode="8DECB0B9-96C5-42A5-A53A-6963C38EB99B">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" />
+    <MajorUpgrade DowngradeErrorMessage="A newer KumaKeys version is already installed." />
+    <Media Id="1" Cabinet="DeviceController.cab" EmbedCab="yes" />
+    <Property Id="ARPPRODUCTICON" Value="AppIcon" />
+    <Property Id="ARPURLINFOABOUT" Value="https://aditusan.dev" />
+    <Property Id="ARPCOMMENTS" Value="Bluetooth keyboard and generic gamepad preview. PC sender mode requires Bluetooth LE peripheral support from the adapter and driver." />
+    <Icon Id="AppIcon" SourceFile="$(var.AppIcon)" />
+    <Property Id="WINDOWSBUILD"><RegistrySearch Id="WindowsBuildSearch" Root="HKLM" Key="SOFTWARE\Microsoft\Windows NT\CurrentVersion" Name="CurrentBuildNumber" Type="raw" Win64="yes" /></Property>
+    <Condition Message="KumaKeys requires 64-bit Windows 10 version 2004 or later.">Installed OR (VersionNT64 AND WINDOWSBUILD &gt;= 19041)</Condition>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder"><Directory Id="INSTALLDIR" Name="KumaKeys" /></Directory>
+      <Directory Id="ProgramMenuFolder"><Directory Id="ControllerMenu" Name="KumaKeys">
+        <Component Id="ControllerShortcuts" Guid="7CE240BB-861C-5974-B414-9A70F4ADD443" Win64="yes">
+          <Shortcut Id="LaunchController" Name="KumaKeys" Target="[INSTALLDIR]KumaKeys.exe" WorkingDirectory="INSTALLDIR" Icon="AppIcon" />
+          <Shortcut Id="UninstallController" Name="Uninstall KumaKeys" Target="[SystemFolder]msiexec.exe" Arguments="/x [ProductCode]" />
+          <RemoveFolder Id="RemoveControllerMenu" On="uninstall" />
+          <RegistryValue Root="HKLM" Key="Software\Aditusan\KumaKeys" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
+        </Component>
+      </Directory></Directory>
+    </Directory>
+    <Feature Id="MainFeature" Title="KumaKeys" Level="1">
+      <ComponentGroupRef Id="ControllerFiles" /><ComponentRef Id="ControllerShortcuts" />
+    </Feature>
+  </Product>
+</Wix>

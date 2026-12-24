@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/strato-emu/strato",
+  "commit": "ae1566a48285816a87e81d4aeb40bd2f4e56e60b",
+  "origin": "Skyline Team and Contributors",
+  "license": "MPL-2.0",
+  "files": {
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/OnScreenItemDefinitions.kt": "77711990bacbe9a6a09e1f200674b2070acf8077313d7ac9c26aec24a7372127",
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/OnScreenControllerView.kt": "06b31114ceffcd5f0acd5a384b24cb0276f45a20ccdf78c609919bfcb4ead245",
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/OnScreenEditActivity.kt": "17e1c9715b03bf68d908bf20740aa334d78c4294675ec8bcde62aa806a5b6a84",
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/ConfigurableButton.kt": "41d640a185a192f436b5deaf66910cb8ca7a6717cef6b919c1e38fb02af8661f",
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/OnScreenConfiguration.kt": "1b19d0d5422734a08c25fe817bb673a6457cf4779eb484bc43ec9828234958f9",
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/OnScreenEditInfo.kt": "6dde4a0648684ad2f05511d3b012cca72d7a7ca63ed214972f370fab7bb122bf",
+    "app/src/main/java/org/stratoemu/strato/input/onscreen/OnScreenButton.kt": "bec7200ce607818d76b0eb863524dc7a9f3bc834c2e29958eb1f7bf0d0dffb2a",
+    "app/src/main/res/drawable/ic_button.xml": "1b06cab40ef961489919de3cf81943b18cb7c965a782a0a124ee7400e5f0fa02",
+    "app/src/main/res/drawable/ic_trigger_button_right.xml": "ff6d4bd9e712fb1f01c8eec19e4c553f34d4b192dd8a2fbf1d609177ee621876",
+    "app/src/main/res/drawable/ic_rectangular_button.xml": "e7cae9c960d52df06d5aec24da74fadef428920a60be883c749d670d1a8cc587",
+    "app/src/main/res/drawable/ic_trigger_button_left.xml": "442dcc62fb2fef10ece4afbbc2d59162bb23c045d50ed3bebec3d0e97e11e87c",
+    "app/src/main/res/drawable/ic_stick.xml": "152b9b343fb391675dff4f0d457a3294548914929ee73c35738279f8e3f20218",
+    "LICENSE.md": "cc5470feed66192387f06ae93aed0bd4fefae5a5fd7c1e54a4acf4ea64f1028b"
+  }
+}
